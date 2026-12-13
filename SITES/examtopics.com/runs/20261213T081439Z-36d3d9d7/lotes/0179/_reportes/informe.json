@@ -1,0 +1,153 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T12:59:18.591269+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/fortinet/nse7-sse-ad-25/view/",
+    "https://www.examtopics.com/exams/fortinet/nse7-sse-ar-26/",
+    "https://www.examtopics.com/exams/fortinet/nse7-sse-ar-26/view/",
+    "https://www.examtopics.com/exams/fortinet/nse7-zta-7-2/",
+    "https://www.examtopics.com/exams/fortinet/nse7-zta-7-2/view/",
+    "https://www.examtopics.com/exams/fortinet/nse7/",
+    "https://www.examtopics.com/exams/fortinet/nse7/view/",
+    "https://www.examtopics.com/exams/fortinet/nse7_efw-62/",
+    "https://www.examtopics.com/exams/fortinet/nse7_efw-62/view/",
+    "https://www.examtopics.com/exams/fortinet/nse7_efw-64/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 28,
+  "fotografias_descargadas": 28,
+  "bytes_fotografias": 3772692,
+  "recursos_pendientes": 78,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 3772692,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://img.examtopics.com/nse7-sse-ad-25/image1.png",
+      "archivo": "recursos/2c/2cdf1492cb5c0751e943-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-sse-ad-25/image2.png",
+      "archivo": "recursos/83/83115acfa9df7a4537d1-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-sse-ad-25/image3.png",
+      "archivo": "recursos/20/20dc5a4e18f96a334e68-image3.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-sse-ad-25/image4.png",
+      "archivo": "recursos/26/268fe2c41490386a1996-image4.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-sse-ad-25/image5.png",
+      "archivo": "recursos/45/4556fc7394c59f8cb783-image5.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-sse-ad-25/image6.png",
+      "archivo": "recursos/a9/a91a1abf5d186b89fa1b-image6.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-sse-ad-25/image7.png",
+      "archivo": "recursos/f8/f8e333dd6638ccfc1b70-image7.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-sse-ad-25/image8.png",
+      "archivo": "recursos/88/88f22b62a079702158a3-image8.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-sse-ad-25/image9.png",
+      "archivo": "recursos/3d/3d97d7af2afcf487b99b-image9.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-sse-ad-25/image10.png",
+      "archivo": "recursos/1b/1bb21d5899fdbb154851-image10.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-sse-ar-26/image1.png",
+      "archivo": "recursos/c1/c16dfd1a9a7ed52611ce-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-sse-ar-26/image2.png",
+      "archivo": "recursos/9c/9cbd558c9d16dd877ef1-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-zta-7-2/image1.png",
+      "archivo": "recursos/ed/edeb7b7ed26c523c7b1b-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-zta-7-2/image2.png",
+      "archivo": "recursos/a6/a671f973a4a4ff6a2aaa-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-zta-7-2/image3.png",
+      "archivo": "recursos/a7/a7c31d323cddb7d6caa1-image3.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-zta-7-2/image4.png",
+      "archivo": "recursos/76/761cf693e57ae35c1ee1-image4.png"
+    },
+    {
+      "url": "https://img.examtopics.com/nse7-zta-7-2/image5.png",
+      "archivo": "recursos/21/213ad2539ad8993be93e-image5.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03592/0000300001.png",
+      "archivo": "recursos/d3/d38d4fa2b802e0834e2b-0000300001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03592/0000500001.png",
+      "archivo": "recursos/ef/ef9d2a35a180831eb09a-0000500001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03592/0000800001.png",
+      "archivo": "recursos/cd/cde3e5cb29fd918ff5a4-0000800001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03592/0000900001.png",
+      "archivo": "recursos/e2/e2f1b204de19365da63b-0000900001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03592/0001000001.jpg",
+      "archivo": "recursos/23/236f1b1be17c0b81f563-0001000001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03593/0000200001.png",
+      "archivo": "recursos/56/5617944ad696230099e7-0000200001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03593/0000300001.jpg",
+      "archivo": "recursos/e5/e5e4e1bdbb5f1d0ccdaa-0000300001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03593/0000500001.png",
+      "archivo": "recursos/65/6556a24dd682d2e8e8ec-0000500001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03593/0000600001.png",
+      "archivo": "recursos/ce/ce91da06930cd0605274-0000600001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03593/0000800001.jpg",
+      "archivo": "recursos/00/005699034c130ba224cc-0000800001.jpg"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03593/0000900001.png",
+      "archivo": "recursos/b0/b07c644c1f1e176183da-0000900001.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 4545173
+}
