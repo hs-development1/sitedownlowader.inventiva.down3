@@ -1,0 +1,145 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T10:03:22.005775+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/cisco/300-715/",
+    "https://www.examtopics.com/exams/cisco/300-715/view/",
+    "https://www.examtopics.com/exams/cisco/300-720/",
+    "https://www.examtopics.com/exams/cisco/300-720/view/",
+    "https://www.examtopics.com/exams/cisco/300-725/",
+    "https://www.examtopics.com/exams/cisco/300-725/view/",
+    "https://www.examtopics.com/exams/cisco/300-730/",
+    "https://www.examtopics.com/exams/cisco/300-730/view/",
+    "https://www.examtopics.com/exams/cisco/300-735/",
+    "https://www.examtopics.com/exams/cisco/300-735/view/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 26,
+  "fotografias_descargadas": 26,
+  "bytes_fotografias": 2663240,
+  "recursos_pendientes": 77,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 2663240,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04307/0000300001.png",
+      "archivo": "recursos/2c/2c5a7d889ecd597ad3ca-0000300001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/04307/0000300002.png",
+      "archivo": "recursos/e4/e43d7acdd74b3a1a02c5-0000300002.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03403/0000200001.png",
+      "archivo": "recursos/c9/c93047d564d1ad977177-0000200001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03403/0000200002.png",
+      "archivo": "recursos/45/457a3d1553e492b94db1-0000200002.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03403/0000300001.png",
+      "archivo": "recursos/c3/c341ab6665e103103003-0000300001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03403/0000500001.png",
+      "archivo": "recursos/ed/edfb8f2ad8a7b3a74af7-0000500001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03403/0000500002.png",
+      "archivo": "recursos/9d/9de696a63d3fb9fe1f17-0000500002.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03913/0000300001.png",
+      "archivo": "recursos/ed/ed04006ed90f6b3c8f5b-0000300001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03913/0000400001.png",
+      "archivo": "recursos/af/afc7b5efd7f5a7ea013a-0000400001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03913/0000500001.png",
+      "archivo": "recursos/ef/efeffa1ba746809d55fd-0000500001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03913/0000600001.png",
+      "archivo": "recursos/79/79391d045d089aa2025d-0000600001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03913/0000600002.png",
+      "archivo": "recursos/fa/fad5764bfab7b66a15bd-0000600002.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03913/0000700001.png",
+      "archivo": "recursos/81/81047b244b23d82655e3-0000700001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03913/0000700002.png",
+      "archivo": "recursos/fe/fe1992f211075cd7d451-0000700002.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03913/0000900001.png",
+      "archivo": "recursos/99/996a49abe00ca36f7120-0000900001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03913/0001000001.png",
+      "archivo": "recursos/54/54716abdb18d64b0c771-0001000001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03216/0000300001.png",
+      "archivo": "recursos/2a/2a86ae47c9f38cfc1590-0000300001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03216/0000300002.png",
+      "archivo": "recursos/dd/ddec02f4666e78ff1377-0000300002.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03216/0000400001.png",
+      "archivo": "recursos/20/20279a8cbdce1e303592-0000400001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03216/0000500001.png",
+      "archivo": "recursos/0d/0d6adcb08a1c61dfcb24-0000500001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03216/0000600001.png",
+      "archivo": "recursos/17/17dddabd2508c6c6e771-0000600001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03216/0000600002.png",
+      "archivo": "recursos/99/99ebf888a89a2f2697a9-0000600002.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03216/0000700001.png",
+      "archivo": "recursos/49/490861893f4b927a5e6c-0000700001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03216/0000800001.png",
+      "archivo": "recursos/91/91b213afbfe58c4025b8-0000800001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03216/0000900001.png",
+      "archivo": "recursos/90/904256a9045d9aed3d0c-0000900001.png"
+    },
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/03216/0000900002.jpg",
+      "archivo": "recursos/8c/8cb5d68f987b2fc09001-0000900002.jpg"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 3429922
+}
