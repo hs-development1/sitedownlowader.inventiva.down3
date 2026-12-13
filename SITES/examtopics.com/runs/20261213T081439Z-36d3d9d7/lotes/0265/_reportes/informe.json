@@ -1,0 +1,57 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T15:21:50.002699+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/isaca/ccoa/view/",
+    "https://www.examtopics.com/exams/isaca/cdpse/",
+    "https://www.examtopics.com/exams/isaca/cdpse/view/",
+    "https://www.examtopics.com/exams/isaca/cgeit/",
+    "https://www.examtopics.com/exams/isaca/cgeit/view/",
+    "https://www.examtopics.com/exams/isaca/cisa/",
+    "https://www.examtopics.com/exams/isaca/cisa/view/",
+    "https://www.examtopics.com/exams/isaca/cism/",
+    "https://www.examtopics.com/exams/isaca/cism/view/",
+    "https://www.examtopics.com/exams/isaca/cobit-2019-design-and-implementation/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 4,
+  "fotografias_descargadas": 4,
+  "bytes_fotografias": 182121,
+  "recursos_pendientes": 52,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 182121,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://img.examtopics.com/ccoa/image1.png",
+      "archivo": "recursos/82/82c757d1d9612a6fd9db-image1.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccoa/image2.png",
+      "archivo": "recursos/43/43e8ff110c459824556e-image2.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccoa/image3.png",
+      "archivo": "recursos/39/39037f22f6add4170547-image3.png"
+    },
+    {
+      "url": "https://img.examtopics.com/ccoa/image4.png",
+      "archivo": "recursos/75/75054822b1d11ef4c881-image4.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 954042
+}
