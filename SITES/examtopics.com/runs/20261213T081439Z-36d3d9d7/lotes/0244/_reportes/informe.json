@@ -1,0 +1,45 @@
+{
+  "sitio": "https://www.examtopics.com/exams/palo-alto-networks/sse-engineer/",
+  "fecha": "2026-12-13T14:47:00.399388+00:00",
+  "paginas": [
+    "https://www.examtopics.com/exams/ibm/c2010-570/",
+    "https://www.examtopics.com/exams/ibm/c2010-570/view/",
+    "https://www.examtopics.com/exams/ibm/c2010-571/",
+    "https://www.examtopics.com/exams/ibm/c2010-571/view/",
+    "https://www.examtopics.com/exams/ibm/c2010-595/",
+    "https://www.examtopics.com/exams/ibm/c2010-595/view/",
+    "https://www.examtopics.com/exams/ibm/c2020-702/",
+    "https://www.examtopics.com/exams/ibm/c2020-702/view/",
+    "https://www.examtopics.com/exams/ibm/c2020-703/",
+    "https://www.examtopics.com/exams/ibm/c2020-703/view/"
+  ],
+  "paginas_guardadas": 10,
+  "recursos_descargados": 1,
+  "fotografias_descargadas": 1,
+  "bytes_fotografias": 79879,
+  "recursos_pendientes": 49,
+  "presupuesto_recursos_bytes": 110100480,
+  "recursos_bytes": 79879,
+  "maximo_paginas": 10,
+  "paginas_pendientes": 0,
+  "fichas_inmobiliarias": 0,
+  "limite_alcanzado": false,
+  "modo_navegador": true,
+  "advertencia_navegador": "",
+  "recursos": [
+    {
+      "url": "https://www.examtopics.com/assets/media/exam-media/01996/0000300001.png",
+      "archivo": "recursos/82/825c1fdc6b4bebe68df2-0000300001.png"
+    }
+  ],
+  "recursos_externos_omitidos": [
+    "https://connect.facebook.net/en_US/fbevents.js",
+    "https://fonts.googleapis.com/css?family=Roboto+Condensed:regular,500,600,700",
+    "https://www.facebook.com/tr?id=1915380481930084&ev=PageView&noscript=1",
+    "https://www.googletagmanager.com/gtag/js?id=UA-119892649-1",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-NPZ5XJCD",
+    "https://www.googletagmanager.com/ns.html?id=GTM-NPZ5XJCD"
+  ],
+  "errores": [],
+  "bytes": 806064
+}
